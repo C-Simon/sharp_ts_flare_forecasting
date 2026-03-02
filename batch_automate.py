@@ -33,7 +33,7 @@ def create_dataset_specific_config(dataset_key: str):
     dataset_config = AVAILABLE_DATASETS[dataset_key]
 
     # Create configs directory if it doesn't exist
-    configs_dir = "configs"
+    configs_dir = "configs/base"
     os.makedirs(configs_dir, exist_ok=True)
 
     # Create a temporary config file with this dataset's settings
@@ -211,9 +211,9 @@ def run_pipeline_for_dataset(dataset_key: str, config_filename: str):
     commands = [
         "source venv/bin/activate",
         f"echo 'Running Phase B Time Window Ablation for {dataset_key}'",
-        "python3 main.py",
-        "python3 ensemble_evaluation_calibrated.py",  # Calibrated evaluation (handles non-calibrated results)
-        "python3 visualize_ensemble_results_calibrated.py"    # Calibrated visualization (handles non-calibrated results)
+        "python3 train.py",
+        "python3 analysis/ensemble_evaluation_calibrated.py",  # Calibrated evaluation (handles non-calibrated results)
+        "python3 analysis/visualize_ensemble_results_calibrated.py"    # Calibrated visualization (handles non-calibrated results)
     ]
 
     commands.extend([

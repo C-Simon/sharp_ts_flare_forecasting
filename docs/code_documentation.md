@@ -4,7 +4,7 @@ This document provides a comprehensive overview of all Python files in the proje
 
 ## Main Scripts
 
-### main.py
+### train.py
 The main entry point for training and evaluating models. It handles:
 - Command line argument parsing
 - Model initialization
@@ -12,14 +12,14 @@ The main entry point for training and evaluating models. It handles:
 - Model evaluation
 - Results saving
 
-### main_plot_only.py
+### analysis/main_plot_only.py
 A specialized script for generating plots from saved metrics. Features:
 - Command line argument parsing for plot customization
 - Support for different plot types (training curves, metric curves, boxplots)
 - Ensemble metrics visualization
 - Model-specific plot generation
 
-### ensemble_evaluation.py
+### evaluate.py
 Handles ensemble model evaluation and metrics computation. Features:
 - Ensemble prediction computation using model averaging
 - Uncertainty estimation (standard deviation and standard error)
@@ -29,14 +29,14 @@ Handles ensemble model evaluation and metrics computation. Features:
 - Results saving and visualization
 - Integration with metrics manager for consistent evaluation
 
-### attention_explorer.py
+### analysis/attention_explorer.py
 Tool for exploring and visualizing attention patterns in transformer models. Features:
 - Attention weight extraction
 - Pattern visualization
 - Interactive exploration capabilities
 - Support for transformer models
 
-### visualise_attention.py
+### analysis/visualize_attention.py
 Specialized script for generating attention visualizations. Features:
 - Attention pattern extraction
 - Heatmap generation
@@ -45,7 +45,7 @@ Specialized script for generating attention visualizations. Features:
 
 ## Models
 
-### models/transformer.py
+### src/models/transformer_with_attention.py
 Implementation of the base transformer model. Features:
 - Mask-aware transformer architecture
 - Positional encoding
@@ -53,7 +53,7 @@ Implementation of the base transformer model. Features:
 - Feed-forward networks
 - Binary classification head
 
-### models/transformer_with_attention.py
+### src/models/transformer_with_attention.py (extended)
 Extended transformer model with attention visualization capabilities. Features:
 - All features from base transformer
 - Attention weight extraction
@@ -65,7 +65,7 @@ Extended transformer model with attention visualization capabilities. Features:
 
 ## Utils
 
-### utils/training.py
+### src/utils/training.py
 Core training functionality. Features:
 - Model training loop
 - Validation loop
@@ -74,7 +74,7 @@ Core training functionality. Features:
 - Cross-validation support
 - Metrics tracking
 
-### utils/plot_ensemble_metrics.py
+### src/utils/plot_ensemble_metrics.py
 Specialized plotting functions for ensemble results. Features:
 - Boxplot generation
 - Metric visualization
@@ -82,21 +82,21 @@ Specialized plotting functions for ensemble results. Features:
 - Error bar support
 - Uncertainty visualization
 
-### utils/plots.py
+### src/utils/plots.py
 General plotting utilities. Features:
 - Training curve plots
 - Metric curve plots
 - Custom styling
 - Multiple plot types support
 
-### utils/datasets.py
+### src/utils/datasets.py
 Dataset handling and preprocessing. Features:
 - HDF5 dataset implementation
 - Data loading
 - Preprocessing utilities
 - Mask handling
 
-### utils/metrics_manager.py
+### src/utils/metrics_manager.py
 Metrics computation and management. Features:
 - Metric calculation
 - Results aggregation
@@ -106,7 +106,7 @@ Metrics computation and management. Features:
 - Metrics summary statistics
 - JSON-based metrics storage
 
-### utils/metrics.py
+### src/utils/metrics.py
 Core metrics implementation. Features:
 - TSS calculation
 - HSS calculation
@@ -114,14 +114,14 @@ Core metrics implementation. Features:
 - AUC computation
 - Custom metric support
 
-### utils/path_manager.py
+### src/utils/path_manager.py
 Path and file management. Features:
 - Path construction
 - File organization
 - Model checkpoint handling
 - Results directory management
 
-### utils/model_manager.py
+### src/utils/model_manager.py
 Model management utilities. Features:
 - Model loading
 - Model saving
@@ -174,22 +174,22 @@ Central configuration file containing:
 
 ### Training a Model
 ```python
-python main.py --task M+ --model_type transformer
+python train.py --task M+ --model_type transformer
 ```
 
 ### Generating Plots
 ```python
-python main_plot_only.py --plot_ensemble --metrics TSS HSS F1
+python analysis/main_plot_only.py --plot_ensemble --metrics TSS HSS F1
 ```
 
 ### Evaluating Ensemble
 ```python
-python ensemble_evaluation.py --task M+ --model_type transformer
+python evaluate.py --task M+ --model_type transformer
 ```
 
 ### Visualizing Attention
 ```python
-python visualise_attention.py --model_path path/to/model --data_path path/to/data
+python analysis/visualize_attention.py --model_path path/to/model --data_path path/to/data
 ```
 
 ## Dependencies
@@ -202,24 +202,26 @@ python visualise_attention.py --model_path path/to/model --data_path path/to/dat
 ## File Structure
 ```
 project/
-├── main.py
-├── main_plot_only.py
-├── ensemble_evaluation.py
-├── attention_explorer.py
-├── visualise_attention.py
+├── train.py
+├── evaluate.py
 ├── config.py
-├── models/
-│   ├── transformer.py
-│   └── transformer_with_attention.py
-├── utils/
-│   ├── training.py
-│   ├── plot_ensemble_metrics.py
-│   ├── plots.py
-│   ├── datasets.py
-│   ├── metrics_manager.py
-│   ├── metrics.py
-│   ├── path_manager.py
-│   └── model_manager.py
+├── analysis/
+│   ├── main_plot_only.py
+│   ├── attention_explorer.py
+│   ├── visualize_attention.py
+│   └── ...
+├── src/
+│   ├── models/
+│   │   └── transformer_with_attention.py
+│   └── utils/
+│       ├── training.py
+│       ├── plot_ensemble_metrics.py
+│       ├── plots.py
+│       ├── datasets.py
+│       ├── metrics_manager.py
+│       ├── metrics.py
+│       ├── path_manager.py
+│       └── model_manager.py
 └── data/
     └── ...
 ```
@@ -257,7 +259,7 @@ project/
 
 ## Attention Visualization Tools
 
-### 1. Attention Explorer (`attention_explorer.py`)
+### 1. Attention Explorer (`analysis/attention_explorer.py`)
 
 The Attention Explorer is a tool for analyzing and visualizing attention patterns in transformer models. It provides comprehensive visualization of attention maps across different layers and heads.
 
@@ -269,7 +271,7 @@ The Attention Explorer is a tool for analyzing and visualizing attention pattern
 
 #### Usage:
 ```bash
-python attention_explorer.py --model_path results/M+/models/M+_transformer_model_12h_fold4.pt --data_path data/M+_flare_test.h5 --sample_index 0 --plot_avg
+python analysis/attention_explorer.py --model_path results/M+/models/M+_transformer_model_12h_fold4.pt --data_path data/M+_flare_test.h5 --sample_index 0 --plot_avg
 ```
 
 #### Parameters:
@@ -284,7 +286,7 @@ python attention_explorer.py --model_path results/M+/models/M+_transformer_model
 - If `--plot_avg` is used, saves average attention maps for each layer
 - Filenames include window size, fold number, and sample index
 
-### 2. Attention Visualizer (`visualise_attention.py`)
+### 2. Attention Visualizer (`analysis/visualize_attention.py`)
 
 The Attention Visualizer provides detailed analysis of attention patterns and their relationship with input features. It offers three types of visualizations for a deeper understanding of the model's attention mechanisms.
 
@@ -296,7 +298,7 @@ The Attention Visualizer provides detailed analysis of attention patterns and th
 
 #### Usage:
 ```bash
-python visualise_attention.py --model_path results/M+/models/M+_transformer_model_12h_fold4.pt --data_path data/M+_flare_test.h5 --sample_index 45 --layer_index 0 --head_index 0
+python analysis/visualize_attention.py --model_path results/M+/models/M+_transformer_model_12h_fold4.pt --data_path data/M+_flare_test.h5 --sample_index 45 --layer_index 0 --head_index 0
 ```
 
 #### Parameters:
@@ -333,17 +335,17 @@ python visualise_attention.py --model_path results/M+/models/M+_transformer_mode
    - Demonstrates the impact of attention on feature importance
 
 #### Best Practices:
-1. Start with `attention_explorer.py` for a broad overview of attention patterns
-2. Use `visualise_attention.py` for detailed analysis of specific layers/heads
+1. Start with `analysis/attention_explorer.py` for a broad overview of attention patterns
+2. Use `analysis/visualize_attention.py` for detailed analysis of specific layers/heads
 3. Compare attention patterns across different samples to identify consistent patterns
-4. Use the `--plot_avg` flag in `attention_explorer.py` to identify dominant attention patterns
+4. Use the `--plot_avg` flag in `analysis/attention_explorer.py` to identify dominant attention patterns
 5. Analyze attention-weighted features to understand feature importance
 
 #### Example Analysis Workflow:
-1. Run `attention_explorer.py` with `--plot_avg` to identify interesting layers
-    e.g. python attention_explorer.py --model_path results/M+/models/M+_transformer_model_24h_fold0.pt --data_path data/M+_flare_test.h5 --sample_index 0 --plot_avg
-2. Use `visualise_attention.py` to analyze specific layers/heads in detail
-    e.g. python visualise_attention.py --model_path results/M+/models/M+_transformer_model_12h_fold4.pt --data_path data/M+_flare_test.h5 --sample_index 3 --layer_index 0 --head_index 0 --features "TOTUSJH" "TOTBSQ" "TOTPOT" "TOTUSJZ" 
+1. Run `analysis/attention_explorer.py` with `--plot_avg` to identify interesting layers
+    e.g. python analysis/attention_explorer.py --model_path results/M+/models/M+_transformer_model_24h_fold0.pt --data_path data/M+_flare_test.h5 --sample_index 0 --plot_avg
+2. Use `analysis/visualize_attention.py` to analyze specific layers/heads in detail
+    e.g. python analysis/visualize_attention.py --model_path results/M+/models/M+_transformer_model_12h_fold4.pt --data_path data/M+_flare_test.h5 --sample_index 3 --layer_index 0 --head_index 0 --features "TOTUSJH" "TOTBSQ" "TOTPOT" "TOTUSJZ" 
 3. Compare attention patterns across different samples
 4. Analyze attention-weighted features to understand model behavior
 
@@ -441,8 +443,8 @@ python visualise_attention.py --model_path results/M+/models/M+_transformer_mode
 ### Tips for Effective Analysis
 
 1. **Start Broad, Then Focus**
-   - Begin with `attention_explorer.py` to get an overview
-   - Use `visualise_attention.py` to dive into interesting patterns
+   - Begin with `analysis/attention_explorer.py` to get an overview
+   - Use `analysis/visualize_attention.py` to dive into interesting patterns
    - Compare patterns across different samples and models
 
 2. **Look for Consistency**

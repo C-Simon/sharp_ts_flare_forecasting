@@ -3,7 +3,7 @@
 # Includes all 384 configurations across 4 dimensions, 4 layers, 4 attention heads, 4 learning rates, 3 seeds
 # Uses clean dataset with 17 features and chronological split
 
-base_command: "python3 main.py --config {conf} && python3 ensemble_evaluation_calibrated.py --config {conf}"
+base_command: "python3 train.py --config {conf} && python3 analysis/ensemble_evaluation_calibrated.py --config {conf}"
 
 fixed:
   DATA_CONFIG:

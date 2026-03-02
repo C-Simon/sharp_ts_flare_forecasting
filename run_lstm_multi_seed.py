@@ -12,7 +12,7 @@ from pathlib import Path
 
 def run_lstm_seed(seed, session_name):
     """Run LSTM baseline for a specific seed in a tmux session."""
-    config_file = f"configs/config_m_22f_chrono_all_lstm_s{seed}.py"
+    config_file = f"configs/base/config_m_22f_chrono_all_lstm_s{seed}.py"
     
     # Check if config file exists
     if not os.path.exists(config_file):
@@ -29,7 +29,7 @@ def run_lstm_seed(seed, session_name):
     cd {base_dir}
     source venv/bin/activate
     export CUDA_VISIBLE_DEVICES=0
-    python3 main.py --config {config_file}
+    python3 train.py --config {config_file}
     """
     
     # Send command to tmux session
@@ -59,7 +59,7 @@ def main():
     base_session_name = "lstm_baseline"
     
     # Check if config files exist
-    config_files = [f"configs/config_m_22f_chrono_all_lstm_s{seed}.py" for seed in seeds]
+    config_files = [f"configs/base/config_m_22f_chrono_all_lstm_s{seed}.py" for seed in seeds]
     missing_configs = [f for f in config_files if not os.path.exists(f)]
     
     if missing_configs:

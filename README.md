@@ -17,7 +17,7 @@ This project implements a transformer-based model for solar flare forecasting us
 ```
 .
 ├── config.py              # Configuration settings
-├── main.py               # Main training script
+├── train.py               # Main training script
 ├── models/               # Model architectures
 │   └── transformer_with_attention.py
 ├── utils/                # Utility functions
@@ -63,7 +63,7 @@ Example: if training outputs and datasets are under `/data/projects/sharp_flare`
 1. Configure hyperparameters in `config.py`
 2. Run training:
 ```bash
-python main.py
+python train.py
 ```
 
 ## Configuration
