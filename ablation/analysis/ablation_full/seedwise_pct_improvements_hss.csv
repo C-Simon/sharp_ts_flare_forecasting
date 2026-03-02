@@ -1,0 +1,16 @@
+config,metric,seed,pct_improvement
+"dim=64, layers=6, heads=8, lr=1e-04",HSS,0,-0.6248148797070113
+"dim=64, layers=6, heads=8, lr=1e-04",HSS,1,1.9445747124158732
+"dim=64, layers=6, heads=8, lr=1e-04",HSS,2,11.780557297015807
+"dim=64, layers=4, heads=4, lr=1e-04",HSS,0,-11.430978813500783
+"dim=64, layers=4, heads=4, lr=1e-04",HSS,1,4.743172453918776
+"dim=64, layers=4, heads=4, lr=1e-04",HSS,2,0.5888749145680157
+"dim=64, layers=6, heads=4, lr=1e-04",HSS,0,-11.428265766766598
+"dim=64, layers=6, heads=4, lr=1e-04",HSS,1,-9.098944501136929
+"dim=64, layers=6, heads=4, lr=1e-04",HSS,2,5.021126604186571
+"dim=64, layers=6, heads=1, lr=1e-04",HSS,0,-3.207555114364939
+"dim=64, layers=6, heads=1, lr=1e-04",HSS,1,-8.03512486785915
+"dim=64, layers=6, heads=1, lr=1e-04",HSS,2,4.882611491631955
+"dim=128, layers=4, heads=8, lr=1e-04",HSS,0,0.604508514098983
+"dim=128, layers=4, heads=8, lr=1e-04",HSS,1,2.8689072034831318
+"dim=128, layers=4, heads=8, lr=1e-04",HSS,2,-1.1345918763844487

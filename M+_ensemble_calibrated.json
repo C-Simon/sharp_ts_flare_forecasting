@@ -1,0 +1,1721 @@
+{
+  "ss": {
+    "window": "ss",
+    "individual_folds": [
+      {
+        "F1": 0.3882978723404255,
+        "AUC": 0.7632718298873501,
+        "MCC": 0.34884448977055676,
+        "TSS": 0.5265436597747004,
+        "HSS": 0.29262652835278286,
+        "TP": 146,
+        "TN": 1558,
+        "FP": 407,
+        "FN": 53,
+        "confusion_matrix": [
+          [
+            1558,
+            407
+          ],
+          [
+            53,
+            146
+          ]
+        ],
+        "threshold": 0.6122448979591836,
+        "fold": 0,
+        "calibrated": false
+      },
+      {
+        "F1": 0.3691588785046729,
+        "AUC": 0.7700129144449986,
+        "MCC": 0.33937749270576467,
+        "TSS": 0.5400258288899971,
+        "HSS": 0.2654714507152564,
+        "TP": 158,
+        "TN": 1466,
+        "FP": 499,
+        "FN": 41,
+        "confusion_matrix": [
+          [
+            1466,
+            499
+          ],
+          [
+            41,
+            158
+          ]
+        ],
+        "threshold": 0.26530612244897955,
+        "fold": 1,
+        "calibrated": false
+      },
+      {
+        "F1": 0.4172876304023845,
+        "AUC": 0.767280422468577,
+        "MCC": 0.3740535507046497,
+        "TSS": 0.534560844937154,
+        "HSS": 0.33069764940024743,
+        "TP": 140,
+        "TN": 1633,
+        "FP": 332,
+        "FN": 59,
+        "confusion_matrix": [
+          [
+            1633,
+            332
+          ],
+          [
+            59,
+            140
+          ]
+        ],
+        "threshold": 0.6938775510204082,
+        "fold": 2,
+        "calibrated": false
+      },
+      {
+        "F1": 0.4205607476635514,
+        "AUC": 0.7608244786272328,
+        "MCC": 0.3735888112233103,
+        "TSS": 0.5216489572544658,
+        "HSS": 0.33633532128471016,
+        "TP": 135,
+        "TN": 1657,
+        "FP": 308,
+        "FN": 64,
+        "confusion_matrix": [
+          [
+            1657,
+            308
+          ],
+          [
+            64,
+            135
+          ]
+        ],
+        "threshold": 0.6530612244897959,
+        "fold": 3,
+        "calibrated": false
+      },
+      {
+        "F1": 0.3270935960591133,
+        "AUC": 0.751691025100055,
+        "MCC": 0.3001342204884031,
+        "TSS": 0.5033820502001098,
+        "HSS": 0.21033375149330125,
+        "TP": 166,
+        "TN": 1315,
+        "FP": 650,
+        "FN": 33,
+        "confusion_matrix": [
+          [
+            1315,
+            650
+          ],
+          [
+            33,
+            166
+          ]
+        ],
+        "threshold": 0.4693877551020408,
+        "fold": 4,
+        "calibrated": false
+      }
+    ],
+    "ensemble_strategies": {
+      "majority_vote_calibrated": {
+        "F1": 0.3882978723404255,
+        "AUC": 0.7632718298873501,
+        "MCC": 0.34884448977055676,
+        "TSS": 0.5265436597747004,
+        "HSS": 0.29262652835278286,
+        "TP": 146,
+        "TN": 1558,
+        "FP": 407,
+        "FN": 53,
+        "confusion_matrix": [
+          [
+            1558,
+            407
+          ],
+          [
+            53,
+            146
+          ]
+        ],
+        "strategy": "majority_vote_calibrated",
+        "threshold": 0.5
+      },
+      "average_calibrated_probabilities": {
+        "F1": 0.37394451145958985,
+        "AUC": 0.7685820962317951,
+        "MCC": 0.34168972225871586,
+        "TSS": 0.5371641924635903,
+        "HSS": 0.2722237198162798,
+        "TP": 155,
+        "TN": 1490,
+        "FP": 475,
+        "FN": 44,
+        "confusion_matrix": [
+          [
+            1490,
+            475
+          ],
+          [
+            44,
+            155
+          ]
+        ],
+        "strategy": "average_calibrated_probabilities",
+        "threshold": 0.5
+      },
+      "weighted_calibrated_average": {
+        "F1": 0.37575757575757573,
+        "AUC": 0.7695999079366298,
+        "MCC": 0.3436309054396129,
+        "TSS": 0.5391998158732595,
+        "HSS": 0.27451189726016695,
+        "TP": 155,
+        "TN": 1494,
+        "FP": 471,
+        "FN": 44,
+        "confusion_matrix": [
+          [
+            1494,
+            471
+          ],
+          [
+            44,
+            155
+          ]
+        ],
+        "strategy": "weighted_calibrated_average",
+        "threshold": 0.5,
+        "fold_weights": [
+          0.20049935681517855,
+          0.20563314996966658,
+          0.20355217197817552,
+          0.19863553282092783,
+          0.19167978841605143
+        ]
+      },
+      "weighted_calibrated_probabilities_weighted_thresholds": {
+        "F1": 0.38980891719745225,
+        "AUC": 0.7742439935044177,
+        "MCC": 0.3566749657461841,
+        "TSS": 0.5484879870088355,
+        "HSS": 0.2927004350697913,
+        "TP": 153,
+        "TN": 1532,
+        "FP": 433,
+        "FN": 46,
+        "confusion_matrix": [
+          [
+            1532,
+            433
+          ],
+          [
+            46,
+            153
+          ]
+        ],
+        "strategy": "weighted_calibrated_probabilities_weighted_thresholds",
+        "threshold": 0.5382440343909768,
+        "fold_weights": [
+          0.20049935681517855,
+          0.20563314996966658,
+          0.20355217197817552,
+          0.19863553282092783,
+          0.19167978841605143
+        ],
+        "weighted_threshold": 0.5382440343909768
+      },
+      "average_raw_probabilities": {
+        "F1": 0.37394451145958985,
+        "AUC": 0.7685820962317951,
+        "MCC": 0.34168972225871586,
+        "TSS": 0.5371641924635903,
+        "HSS": 0.2722237198162798,
+        "TP": 155,
+        "TN": 1490,
+        "FP": 475,
+        "FN": 44,
+        "confusion_matrix": [
+          [
+            1490,
+            475
+          ],
+          [
+            44,
+            155
+          ]
+        ],
+        "strategy": "average_raw_probabilities",
+        "threshold": 0.5
+      }
+    },
+    "best_ensemble": {
+      "F1": 0.38980891719745225,
+      "AUC": 0.7742439935044177,
+      "MCC": 0.3566749657461841,
+      "TSS": 0.5484879870088355,
+      "HSS": 0.2927004350697913,
+      "TP": 153,
+      "TN": 1532,
+      "FP": 433,
+      "FN": 46,
+      "confusion_matrix": [
+        [
+          1532,
+          433
+        ],
+        [
+          46,
+          153
+        ]
+      ],
+      "strategy": "weighted_calibrated_probabilities_weighted_thresholds",
+      "threshold": 0.5382440343909768,
+      "fold_weights": [
+        0.20049935681517855,
+        0.20563314996966658,
+        0.20355217197817552,
+        0.19863553282092783,
+        0.19167978841605143
+      ],
+      "weighted_threshold": 0.5382440343909768
+    },
+    "performance_analysis": {
+      "individual_mean_tss": 0.5252322682112854,
+      "individual_std_tss": 0.01263221020777362,
+      "individual_max_tss": 0.5400258288899971,
+      "individual_min_tss": 0.5033820502001098,
+      "ensemble_tss": 0.5484879870088355,
+      "tss_improvement_vs_mean": 0.023255718797550062,
+      "tss_improvement_vs_best": 0.008462158118838436,
+      "individual_mean_f1": 0.3844797449940295,
+      "individual_std_f1": 0.03441125756087437,
+      "individual_max_f1": 0.4205607476635514,
+      "ensemble_f1": 0.38980891719745225,
+      "f1_improvement_vs_mean": 0.005329172203422772,
+      "f1_improvement_vs_best": -0.03075183046609914,
+      "individual_mean_mcc": 0.3471997129785369,
+      "individual_std_mcc": 0.027190314859607184,
+      "individual_max_mcc": 0.3740535507046497,
+      "ensemble_mcc": 0.3566749657461841,
+      "mcc_improvement_vs_mean": 0.009475252767647213,
+      "mcc_improvement_vs_best": -0.01737858495846556
+    },
+    "calibration_info": {
+      "n_calibrated_folds": 0,
+      "n_total_folds": 5,
+      "calibration_types": [
+        "None",
+        "None",
+        "None",
+        "None",
+        "None"
+      ],
+      "tau_stars": [
+        0.6122448979591836,
+        0.26530612244897955,
+        0.6938775510204082,
+        0.6530612244897959,
+        0.4693877551020408
+      ],
+      "note": "Ensemble uses calibrated probabilities from per-fold calibration pipeline"
+    },
+    "thresholds": {
+      "fold_thresholds": [
+        0.6122448979591836,
+        0.26530612244897955,
+        0.6938775510204082,
+        0.6530612244897959,
+        0.4693877551020408
+      ],
+      "ensemble_threshold": 0.5382440343909768,
+      "best_strategy": "weighted_calibrated_probabilities_weighted_thresholds",
+      "fold_weights": [
+        0.20049935681517855,
+        0.20563314996966658,
+        0.20355217197817552,
+        0.19863553282092783,
+        0.19167978841605143
+      ],
+      "note": "Thresholds from per-fold calibration, no test set optimization"
+    },
+    "metadata": {
+      "n_folds": 5,
+      "n_test_samples": 2164,
+      "model_type": "transformer",
+      "dataset": "sharp_dataset_db_SHARPC_clean_NRT_direct_17features_multiwin_empty_win1-16-31-61-121_no_cmask_M+_chrono_default_20pct",
+      "task": "M+",
+      "calibrated_ensemble": true
+    }
+  },
+  "3h": {
+    "window": "3h",
+    "individual_folds": [
+      {
+        "F1": 0.3432282003710575,
+        "AUC": 0.788233789814211,
+        "MCC": 0.33918504997611815,
+        "TSS": 0.576467579628422,
+        "HSS": 0.22735722030308378,
+        "TP": 185,
+        "TN": 1271,
+        "FP": 694,
+        "FN": 14,
+        "confusion_matrix": [
+          [
+            1271,
+            694
+          ],
+          [
+            14,
+            185
+          ]
+        ],
+        "threshold": 0.3061224489795918,
+        "fold": 0,
+        "calibrated": false
+      },
+      {
+        "F1": 0.38063063063063063,
+        "AUC": 0.7923075939493908,
+        "MCC": 0.3626371461473724,
+        "TSS": 0.5846151878987815,
+        "HSS": 0.2775326117966991,
+        "TP": 169,
+        "TN": 1445,
+        "FP": 520,
+        "FN": 30,
+        "confusion_matrix": [
+          [
+            1445,
+            520
+          ],
+          [
+            30,
+            169
+          ]
+        ],
+        "threshold": 0.673469387755102,
+        "fold": 1,
+        "calibrated": false
+      },
+      {
+        "F1": 0.44668587896253603,
+        "AUC": 0.802933241269963,
+        "MCC": 0.41682520753907243,
+        "TSS": 0.6058664825399261,
+        "HSS": 0.3631421069492323,
+        "TP": 155,
+        "TN": 1625,
+        "FP": 340,
+        "FN": 44,
+        "confusion_matrix": [
+          [
+            1625,
+            340
+          ],
+          [
+            44,
+            155
+          ]
+        ],
+        "threshold": 0.6122448979591836,
+        "fold": 2,
+        "calibrated": false
+      },
+      {
+        "F1": 0.3944954128440367,
+        "AUC": 0.8046798879895661,
+        "MCC": 0.3803953896063334,
+        "TSS": 0.6093597759791323,
+        "HSS": 0.2943277785806662,
+        "TP": 172,
+        "TN": 1464,
+        "FP": 501,
+        "FN": 27,
+        "confusion_matrix": [
+          [
+            1464,
+            501
+          ],
+          [
+            27,
+            172
+          ]
+        ],
+        "threshold": 0.4081632653061224,
+        "fold": 3,
+        "calibrated": false
+      },
+      {
+        "F1": 0.3655705996131528,
+        "AUC": 0.8104977815285078,
+        "MCC": 0.3686299221603491,
+        "TSS": 0.6209955630570154,
+        "HSS": 0.25490776519147657,
+        "TP": 189,
+        "TN": 1319,
+        "FP": 646,
+        "FN": 10,
+        "confusion_matrix": [
+          [
+            1319,
+            646
+          ],
+          [
+            10,
+            189
+          ]
+        ],
+        "threshold": 0.16326530612244897,
+        "fold": 4,
+        "calibrated": false
+      }
+    ],
+    "ensemble_strategies": {
+      "majority_vote_calibrated": {
+        "F1": 0.38611713665943603,
+        "AUC": 0.8085593361208077,
+        "MCC": 0.37807273901071725,
+        "TSS": 0.6171186722416152,
+        "HSS": 0.28266061633285583,
+        "TP": 178,
+        "TN": 1420,
+        "FP": 545,
+        "FN": 21,
+        "confusion_matrix": [
+          [
+            1420,
+            545
+          ],
+          [
+            21,
+            178
+          ]
+        ],
+        "strategy": "majority_vote_calibrated",
+        "threshold": 0.5
+      },
+      "average_calibrated_probabilities": {
+        "F1": 0.4028950542822678,
+        "AUC": 0.8017862851151432,
+        "MCC": 0.38393203936233083,
+        "TSS": 0.6035725702302863,
+        "HSS": 0.30587811427564254,
+        "TP": 167,
+        "TN": 1502,
+        "FP": 463,
+        "FN": 32,
+        "confusion_matrix": [
+          [
+            1502,
+            463
+          ],
+          [
+            32,
+            167
+          ]
+        ],
+        "strategy": "average_calibrated_probabilities",
+        "threshold": 0.5
+      },
+      "weighted_calibrated_average": {
+        "F1": 0.40386940749697703,
+        "AUC": 0.8022951909675604,
+        "MCC": 0.3849405121676998,
+        "TSS": 0.6045903819351208,
+        "HSS": 0.30709678089789855,
+        "TP": 167,
+        "TN": 1504,
+        "FP": 461,
+        "FN": 32,
+        "confusion_matrix": [
+          [
+            1504,
+            461
+          ],
+          [
+            32,
+            167
+          ]
+        ],
+        "strategy": "weighted_calibrated_average",
+        "threshold": 0.5,
+        "fold_weights": [
+          0.1923286614660966,
+          0.19504697321191655,
+          0.2021371083681512,
+          0.20330258666218445,
+          0.20718467029165114
+        ]
+      },
+      "weighted_calibrated_probabilities_weighted_thresholds": {
+        "F1": 0.387308533916849,
+        "AUC": 0.8078279437901978,
+        "MCC": 0.3782323220389523,
+        "TSS": 0.6156558875803956,
+        "HSS": 0.28434335739249267,
+        "TP": 177,
+        "TN": 1427,
+        "FP": 538,
+        "FN": 22,
+        "confusion_matrix": [
+          [
+            1427,
+            538
+          ],
+          [
+            22,
+            177
+          ]
+        ],
+        "strategy": "weighted_calibrated_probabilities_weighted_thresholds",
+        "threshold": 0.43079841601236996,
+        "fold_weights": [
+          0.1923286614660966,
+          0.19504697321191655,
+          0.2021371083681512,
+          0.20330258666218445,
+          0.20718467029165114
+        ],
+        "weighted_threshold": 0.43079841601236996
+      },
+      "average_raw_probabilities": {
+        "F1": 0.4028950542822678,
+        "AUC": 0.8017862851151432,
+        "MCC": 0.38393203936233083,
+        "TSS": 0.6035725702302863,
+        "HSS": 0.30587811427564254,
+        "TP": 167,
+        "TN": 1502,
+        "FP": 463,
+        "FN": 32,
+        "confusion_matrix": [
+          [
+            1502,
+            463
+          ],
+          [
+            32,
+            167
+          ]
+        ],
+        "strategy": "average_raw_probabilities",
+        "threshold": 0.5
+      }
+    },
+    "best_ensemble": {
+      "F1": 0.38611713665943603,
+      "AUC": 0.8085593361208077,
+      "MCC": 0.37807273901071725,
+      "TSS": 0.6171186722416152,
+      "HSS": 0.28266061633285583,
+      "TP": 178,
+      "TN": 1420,
+      "FP": 545,
+      "FN": 21,
+      "confusion_matrix": [
+        [
+          1420,
+          545
+        ],
+        [
+          21,
+          178
+        ]
+      ],
+      "strategy": "majority_vote_calibrated",
+      "threshold": 0.5
+    },
+    "performance_analysis": {
+      "individual_mean_tss": 0.5994609178206555,
+      "individual_std_tss": 0.016442924896781196,
+      "individual_max_tss": 0.6209955630570154,
+      "individual_min_tss": 0.576467579628422,
+      "ensemble_tss": 0.6171186722416152,
+      "tss_improvement_vs_mean": 0.017657754420959737,
+      "tss_improvement_vs_best": -0.0038768908154002135,
+      "individual_mean_f1": 0.3861221444842827,
+      "individual_std_f1": 0.03472892373673631,
+      "individual_max_f1": 0.44668587896253603,
+      "ensemble_f1": 0.38611713665943603,
+      "f1_improvement_vs_mean": -5.007824846692266e-06,
+      "f1_improvement_vs_best": -0.0605687423031,
+      "individual_mean_mcc": 0.3735345430858491,
+      "individual_std_mcc": 0.025470960276880974,
+      "individual_max_mcc": 0.41682520753907243,
+      "ensemble_mcc": 0.37807273901071725,
+      "mcc_improvement_vs_mean": 0.004538195924868149,
+      "mcc_improvement_vs_best": -0.03875246852835518
+    },
+    "calibration_info": {
+      "n_calibrated_folds": 0,
+      "n_total_folds": 5,
+      "calibration_types": [
+        "None",
+        "None",
+        "None",
+        "None",
+        "None"
+      ],
+      "tau_stars": [
+        0.3061224489795918,
+        0.673469387755102,
+        0.6122448979591836,
+        0.4081632653061224,
+        0.16326530612244897
+      ],
+      "note": "Ensemble uses calibrated probabilities from per-fold calibration pipeline"
+    },
+    "thresholds": {
+      "fold_thresholds": [
+        0.3061224489795918,
+        0.673469387755102,
+        0.6122448979591836,
+        0.4081632653061224,
+        0.16326530612244897
+      ],
+      "ensemble_threshold": 0.5,
+      "best_strategy": "majority_vote_calibrated",
+      "fold_weights": null,
+      "note": "Thresholds from per-fold calibration, no test set optimization"
+    },
+    "metadata": {
+      "n_folds": 5,
+      "n_test_samples": 2164,
+      "model_type": "transformer",
+      "dataset": "sharp_dataset_db_SHARPC_clean_NRT_direct_17features_multiwin_empty_win1-16-31-61-121_no_cmask_M+_chrono_default_20pct",
+      "task": "M+",
+      "calibrated_ensemble": true
+    }
+  },
+  "6h": {
+    "window": "6h",
+    "individual_folds": [
+      {
+        "F1": 0.4270833333333333,
+        "AUC": 0.8090068663930339,
+        "MCC": 0.40566679813082146,
+        "TSS": 0.6180137327860677,
+        "HSS": 0.33670036015576565,
+        "TP": 164,
+        "TN": 1560,
+        "FP": 405,
+        "FN": 35,
+        "confusion_matrix": [
+          [
+            1560,
+            405
+          ],
+          [
+            35,
+            164
+          ]
+        ],
+        "threshold": 0.3877551020408163,
+        "fold": 0,
+        "calibrated": false
+      },
+      {
+        "F1": 0.35802469135802467,
+        "AUC": 0.7847686268492591,
+        "MCC": 0.3434603754699018,
+        "TSS": 0.569537253698518,
+        "HSS": 0.24803954216446128,
+        "TP": 174,
+        "TN": 1366,
+        "FP": 599,
+        "FN": 25,
+        "confusion_matrix": [
+          [
+            1366,
+            599
+          ],
+          [
+            25,
+            174
+          ]
+        ],
+        "threshold": 0.32653061224489793,
+        "fold": 1,
+        "calibrated": false
+      },
+      {
+        "F1": 0.4144144144144144,
+        "AUC": 0.7984157428363189,
+        "MCC": 0.3898019712232612,
+        "TSS": 0.596831485672638,
+        "HSS": 0.32159924596109646,
+        "TP": 161,
+        "TN": 1548,
+        "FP": 417,
+        "FN": 38,
+        "confusion_matrix": [
+          [
+            1548,
+            417
+          ],
+          [
+            38,
+            161
+          ]
+        ],
+        "threshold": 0.5306122448979591,
+        "fold": 2,
+        "calibrated": false
+      },
+      {
+        "F1": 0.3659574468085106,
+        "AUC": 0.7873770890073778,
+        "MCC": 0.35000834452911056,
+        "TSS": 0.5747541780147557,
+        "HSS": 0.25844477076795525,
+        "TP": 172,
+        "TN": 1396,
+        "FP": 569,
+        "FN": 27,
+        "confusion_matrix": [
+          [
+            1396,
+            569
+          ],
+          [
+            27,
+            172
+          ]
+        ],
+        "threshold": 0.36734693877551017,
+        "fold": 3,
+        "calibrated": false
+      },
+      {
+        "F1": 0.42065491183879095,
+        "AUC": 0.810692137532446,
+        "MCC": 0.40215930304617353,
+        "TSS": 0.6213842750648919,
+        "HSS": 0.32804376382976713,
+        "TP": 167,
+        "TN": 1537,
+        "FP": 428,
+        "FN": 32,
+        "confusion_matrix": [
+          [
+            1537,
+            428
+          ],
+          [
+            32,
+            167
+          ]
+        ],
+        "threshold": 0.6530612244897959,
+        "fold": 4,
+        "calibrated": false
+      }
+    ],
+    "ensemble_strategies": {
+      "majority_vote_calibrated": {
+        "F1": 0.40694789081885857,
+        "AUC": 0.7993376551971051,
+        "MCC": 0.3850884666717845,
+        "TSS": 0.5986753103942103,
+        "HSS": 0.31159764621009745,
+        "TP": 164,
+        "TN": 1522,
+        "FP": 443,
+        "FN": 35,
+        "confusion_matrix": [
+          [
+            1522,
+            443
+          ],
+          [
+            35,
+            164
+          ]
+        ],
+        "strategy": "majority_vote_calibrated",
+        "threshold": 0.5
+      },
+      "average_calibrated_probabilities": {
+        "F1": 0.39563106796116504,
+        "AUC": 0.7919904867850704,
+        "MCC": 0.3723464304331776,
+        "TSS": 0.5839809735701408,
+        "HSS": 0.29765261153321265,
+        "TP": 163,
+        "TN": 1503,
+        "FP": 462,
+        "FN": 36,
+        "confusion_matrix": [
+          [
+            1503,
+            462
+          ],
+          [
+            36,
+            163
+          ]
+        ],
+        "strategy": "average_calibrated_probabilities",
+        "threshold": 0.5
+      },
+      "weighted_calibrated_average": {
+        "F1": 0.3966142684401451,
+        "AUC": 0.7939941437467234,
+        "MCC": 0.374370018609765,
+        "TSS": 0.5879882874934469,
+        "HSS": 0.2986638816796174,
+        "TP": 164,
+        "TN": 1501,
+        "FP": 464,
+        "FN": 35,
+        "confusion_matrix": [
+          [
+            1501,
+            464
+          ],
+          [
+            35,
+            164
+          ]
+        ],
+        "strategy": "weighted_calibrated_average",
+        "threshold": 0.5,
+        "fold_weights": [
+          0.20735091223590463,
+          0.19108648051288388,
+          0.20024401795642682,
+          0.19283682028472193,
+          0.20848176901006274
+        ]
+      },
+      "weighted_calibrated_probabilities_weighted_thresholds": {
+        "F1": 0.3912037037037037,
+        "AUC": 0.7984144641783983,
+        "MCC": 0.37380580526215546,
+        "TSS": 0.5968289283567967,
+        "HSS": 0.2908127344977589,
+        "TP": 169,
+        "TN": 1469,
+        "FP": 496,
+        "FN": 30,
+        "confusion_matrix": [
+          [
+            1469,
+            496
+          ],
+          [
+            30,
+            169
+          ]
+        ],
+        "strategy": "weighted_calibrated_probabilities_weighted_thresholds",
+        "threshold": 0.4560382624694373,
+        "fold_weights": [
+          0.20735091223590463,
+          0.19108648051288388,
+          0.20024401795642682,
+          0.19283682028472193,
+          0.20848176901006274
+        ],
+        "weighted_threshold": 0.4560382624694373
+      },
+      "average_raw_probabilities": {
+        "F1": 0.39563106796116504,
+        "AUC": 0.7919904867850704,
+        "MCC": 0.3723464304331776,
+        "TSS": 0.5839809735701408,
+        "HSS": 0.29765261153321265,
+        "TP": 163,
+        "TN": 1503,
+        "FP": 462,
+        "FN": 36,
+        "confusion_matrix": [
+          [
+            1503,
+            462
+          ],
+          [
+            36,
+            163
+          ]
+        ],
+        "strategy": "average_raw_probabilities",
+        "threshold": 0.5
+      }
+    },
+    "best_ensemble": {
+      "F1": 0.40694789081885857,
+      "AUC": 0.7993376551971051,
+      "MCC": 0.3850884666717845,
+      "TSS": 0.5986753103942103,
+      "HSS": 0.31159764621009745,
+      "TP": 164,
+      "TN": 1522,
+      "FP": 443,
+      "FN": 35,
+      "confusion_matrix": [
+        [
+          1522,
+          443
+        ],
+        [
+          35,
+          164
+        ]
+      ],
+      "strategy": "majority_vote_calibrated",
+      "threshold": 0.5
+    },
+    "performance_analysis": {
+      "individual_mean_tss": 0.5961041850473743,
+      "individual_std_tss": 0.021360078844400807,
+      "individual_max_tss": 0.6213842750648919,
+      "individual_min_tss": 0.569537253698518,
+      "ensemble_tss": 0.5986753103942103,
+      "tss_improvement_vs_mean": 0.002571125346836012,
+      "tss_improvement_vs_best": -0.02270896467068162,
+      "individual_mean_f1": 0.3972269595506148,
+      "individual_std_f1": 0.02915572282464624,
+      "individual_max_f1": 0.4270833333333333,
+      "ensemble_f1": 0.40694789081885857,
+      "f1_improvement_vs_mean": 0.009720931268243749,
+      "f1_improvement_vs_best": -0.020135442514474744,
+      "individual_mean_mcc": 0.3782193584798537,
+      "individual_std_mcc": 0.02632370800328433,
+      "individual_max_mcc": 0.40566679813082146,
+      "ensemble_mcc": 0.3850884666717845,
+      "mcc_improvement_vs_mean": 0.006869108191930762,
+      "mcc_improvement_vs_best": -0.02057833145903698
+    },
+    "calibration_info": {
+      "n_calibrated_folds": 0,
+      "n_total_folds": 5,
+      "calibration_types": [
+        "None",
+        "None",
+        "None",
+        "None",
+        "None"
+      ],
+      "tau_stars": [
+        0.3877551020408163,
+        0.32653061224489793,
+        0.5306122448979591,
+        0.36734693877551017,
+        0.6530612244897959
+      ],
+      "note": "Ensemble uses calibrated probabilities from per-fold calibration pipeline"
+    },
+    "thresholds": {
+      "fold_thresholds": [
+        0.3877551020408163,
+        0.32653061224489793,
+        0.5306122448979591,
+        0.36734693877551017,
+        0.6530612244897959
+      ],
+      "ensemble_threshold": 0.5,
+      "best_strategy": "majority_vote_calibrated",
+      "fold_weights": null,
+      "note": "Thresholds from per-fold calibration, no test set optimization"
+    },
+    "metadata": {
+      "n_folds": 5,
+      "n_test_samples": 2164,
+      "model_type": "transformer",
+      "dataset": "sharp_dataset_db_SHARPC_clean_NRT_direct_17features_multiwin_empty_win1-16-31-61-121_no_cmask_M+_chrono_default_20pct",
+      "task": "M+",
+      "calibrated_ensemble": true
+    }
+  },
+  "12h": {
+    "window": "12h",
+    "individual_folds": [
+      {
+        "F1": 0.40415704387990764,
+        "AUC": 0.814507652767655,
+        "MCC": 0.3936363639028674,
+        "TSS": 0.6290153055353102,
+        "HSS": 0.3058229793392591,
+        "TP": 175,
+        "TN": 1473,
+        "FP": 492,
+        "FN": 24,
+        "confusion_matrix": [
+          [
+            1473,
+            492
+          ],
+          [
+            24,
+            175
+          ]
+        ],
+        "threshold": 0.4081632653061224,
+        "fold": 0,
+        "calibrated": false
+      },
+      {
+        "F1": 0.36989247311827955,
+        "AUC": 0.7899216182694644,
+        "MCC": 0.35427183569797027,
+        "TSS": 0.5798432365389288,
+        "HSS": 0.26340772614955316,
+        "TP": 172,
+        "TN": 1406,
+        "FP": 559,
+        "FN": 27,
+        "confusion_matrix": [
+          [
+            1406,
+            559
+          ],
+          [
+            27,
+            172
+          ]
+        ],
+        "threshold": 0.16326530612244897,
+        "fold": 1,
+        "calibrated": false
+      },
+      {
+        "F1": 0.4444444444444444,
+        "AUC": 0.8166404541792934,
+        "MCC": 0.42313908809480355,
+        "TSS": 0.6332809083585869,
+        "HSS": 0.35823972340163907,
+        "TP": 164,
+        "TN": 1590,
+        "FP": 375,
+        "FN": 35,
+        "confusion_matrix": [
+          [
+            1590,
+            375
+          ],
+          [
+            35,
+            164
+          ]
+        ],
+        "threshold": 0.4897959183673469,
+        "fold": 2,
+        "calibrated": false
+      },
+      {
+        "F1": 0.4356955380577428,
+        "AUC": 0.8160676154308437,
+        "MCC": 0.4163589913436402,
+        "TSS": 0.6321352308616875,
+        "HSS": 0.34695493138436967,
+        "TP": 166,
+        "TN": 1568,
+        "FP": 397,
+        "FN": 33,
+        "confusion_matrix": [
+          [
+            1568,
+            397
+          ],
+          [
+            33,
+            166
+          ]
+        ],
+        "threshold": 0.6938775510204082,
+        "fold": 3,
+        "calibrated": false
+      },
+      {
+        "F1": 0.4018369690011481,
+        "AUC": 0.8132353881366118,
+        "MCC": 0.39123669743345096,
+        "TSS": 0.6264707762732237,
+        "HSS": 0.30292298446631233,
+        "TP": 175,
+        "TN": 1468,
+        "FP": 497,
+        "FN": 24,
+        "confusion_matrix": [
+          [
+            1468,
+            497
+          ],
+          [
+            24,
+            175
+          ]
+        ],
+        "threshold": 0.42857142857142855,
+        "fold": 4,
+        "calibrated": false
+      }
+    ],
+    "ensemble_strategies": {
+      "majority_vote_calibrated": {
+        "F1": 0.4131227217496962,
+        "AUC": 0.8116140498932322,
+        "MCC": 0.39755954661558185,
+        "TSS": 0.6232280997864641,
+        "HSS": 0.31802273231459854,
+        "TP": 170,
+        "TN": 1511,
+        "FP": 454,
+        "FN": 29,
+        "confusion_matrix": [
+          [
+            1511,
+            454
+          ],
+          [
+            29,
+            170
+          ]
+        ],
+        "strategy": "majority_vote_calibrated",
+        "threshold": 0.5
+      },
+      "average_calibrated_probabilities": {
+        "F1": 0.44415243101182655,
+        "AUC": 0.8246231155778895,
+        "MCC": 0.42787591330389585,
+        "TSS": 0.649246231155779,
+        "HSS": 0.3567887076917888,
+        "TP": 169,
+        "TN": 1572,
+        "FP": 393,
+        "FN": 30,
+        "confusion_matrix": [
+          [
+            1572,
+            393
+          ],
+          [
+            30,
+            169
+          ]
+        ],
+        "strategy": "average_calibrated_probabilities",
+        "threshold": 0.5
+      },
+      "weighted_calibrated_average": {
+        "F1": 0.4429882044560944,
+        "AUC": 0.8241142097254721,
+        "MCC": 0.4267134574122666,
+        "TSS": 0.6482284194509443,
+        "HSS": 0.35534745489464903,
+        "TP": 169,
+        "TN": 1570,
+        "FP": 395,
+        "FN": 30,
+        "confusion_matrix": [
+          [
+            1570,
+            395
+          ],
+          [
+            30,
+            169
+          ]
+        ],
+        "strategy": "weighted_calibrated_average",
+        "threshold": 0.5,
+        "fold_weights": [
+          0.20285938144329896,
+          0.18700123711340205,
+          0.20423505154639174,
+          0.20386556701030925,
+          0.20203876288659792
+        ]
+      },
+      "weighted_calibrated_probabilities_weighted_thresholds": {
+        "F1": 0.4171779141104294,
+        "AUC": 0.8136496733029012,
+        "MCC": 0.40170461066338503,
+        "TSS": 0.6272993466058026,
+        "HSS": 0.32307842254025704,
+        "TP": 170,
+        "TN": 1519,
+        "FP": 446,
+        "FN": 29,
+        "confusion_matrix": [
+          [
+            1519,
+            446
+          ],
+          [
+            29,
+            170
+          ]
+        ],
+        "strategy": "weighted_calibrated_probabilities_weighted_thresholds",
+        "threshold": 0.44140983799705447,
+        "fold_weights": [
+          0.20285938144329896,
+          0.18700123711340205,
+          0.20423505154639174,
+          0.20386556701030925,
+          0.20203876288659792
+        ],
+        "weighted_threshold": 0.44140983799705447
+      },
+      "average_raw_probabilities": {
+        "F1": 0.44415243101182655,
+        "AUC": 0.8246231155778895,
+        "MCC": 0.42787591330389585,
+        "TSS": 0.649246231155779,
+        "HSS": 0.3567887076917888,
+        "TP": 169,
+        "TN": 1572,
+        "FP": 393,
+        "FN": 30,
+        "confusion_matrix": [
+          [
+            1572,
+            393
+          ],
+          [
+            30,
+            169
+          ]
+        ],
+        "strategy": "average_raw_probabilities",
+        "threshold": 0.5
+      }
+    },
+    "best_ensemble": {
+      "F1": 0.44415243101182655,
+      "AUC": 0.8246231155778895,
+      "MCC": 0.42787591330389585,
+      "TSS": 0.649246231155779,
+      "HSS": 0.3567887076917888,
+      "TP": 169,
+      "TN": 1572,
+      "FP": 393,
+      "FN": 30,
+      "confusion_matrix": [
+        [
+          1572,
+          393
+        ],
+        [
+          30,
+          169
+        ]
+      ],
+      "strategy": "average_calibrated_probabilities",
+      "threshold": 0.5
+    },
+    "performance_analysis": {
+      "individual_mean_tss": 0.6201490915135475,
+      "individual_std_tss": 0.02029407571011851,
+      "individual_max_tss": 0.6332809083585869,
+      "individual_min_tss": 0.5798432365389288,
+      "ensemble_tss": 0.649246231155779,
+      "tss_improvement_vs_mean": 0.029097139642231484,
+      "tss_improvement_vs_best": 0.015965322797192094,
+      "individual_mean_f1": 0.4112052937003045,
+      "individual_std_f1": 0.02664134264079357,
+      "individual_max_f1": 0.4444444444444444,
+      "ensemble_f1": 0.44415243101182655,
+      "f1_improvement_vs_mean": 0.032947137311522046,
+      "f1_improvement_vs_best": -0.00029201343261786583,
+      "individual_mean_mcc": 0.3957285952945465,
+      "individual_std_mcc": 0.02416677823597743,
+      "individual_max_mcc": 0.42313908809480355,
+      "ensemble_mcc": 0.42787591330389585,
+      "mcc_improvement_vs_mean": 0.032147318009349335,
+      "mcc_improvement_vs_best": 0.004736825209092299
+    },
+    "calibration_info": {
+      "n_calibrated_folds": 0,
+      "n_total_folds": 5,
+      "calibration_types": [
+        "None",
+        "None",
+        "None",
+        "None",
+        "None"
+      ],
+      "tau_stars": [
+        0.4081632653061224,
+        0.16326530612244897,
+        0.4897959183673469,
+        0.6938775510204082,
+        0.42857142857142855
+      ],
+      "note": "Ensemble uses calibrated probabilities from per-fold calibration pipeline"
+    },
+    "thresholds": {
+      "fold_thresholds": [
+        0.4081632653061224,
+        0.16326530612244897,
+        0.4897959183673469,
+        0.6938775510204082,
+        0.42857142857142855
+      ],
+      "ensemble_threshold": 0.5,
+      "best_strategy": "average_calibrated_probabilities",
+      "fold_weights": null,
+      "note": "Thresholds from per-fold calibration, no test set optimization"
+    },
+    "metadata": {
+      "n_folds": 5,
+      "n_test_samples": 2164,
+      "model_type": "transformer",
+      "dataset": "sharp_dataset_db_SHARPC_clean_NRT_direct_17features_multiwin_empty_win1-16-31-61-121_no_cmask_M+_chrono_default_20pct",
+      "task": "M+",
+      "calibrated_ensemble": true
+    }
+  },
+  "24h": {
+    "window": "24h",
+    "individual_folds": [
+      {
+        "F1": 0.386041439476554,
+        "AUC": 0.8070645850115719,
+        "MCC": 0.3768956916842672,
+        "TSS": 0.6141291700231437,
+        "HSS": 0.28275356994838174,
+        "TP": 177,
+        "TN": 1424,
+        "FP": 541,
+        "FN": 22,
+        "confusion_matrix": [
+          [
+            1424,
+            541
+          ],
+          [
+            22,
+            177
+          ]
+        ],
+        "threshold": 0.18367346938775508,
+        "fold": 0,
+        "calibrated": false
+      },
+      {
+        "F1": 0.3762993762993763,
+        "AUC": 0.8066822662932986,
+        "MCC": 0.3709754228375046,
+        "TSS": 0.6133645325865972,
+        "HSS": 0.26977988790243934,
+        "TP": 181,
+        "TN": 1383,
+        "FP": 582,
+        "FN": 18,
+        "confusion_matrix": [
+          [
+            1383,
+            582
+          ],
+          [
+            18,
+            181
+          ]
+        ],
+        "threshold": 0.2040816326530612,
+        "fold": 1,
+        "calibrated": false
+      },
+      {
+        "F1": 0.3990719257540603,
+        "AUC": 0.8072244172516526,
+        "MCC": 0.3851646578250766,
+        "TSS": 0.6144488345033052,
+        "HSS": 0.30005857030997307,
+        "TP": 172,
+        "TN": 1474,
+        "FP": 491,
+        "FN": 27,
+        "confusion_matrix": [
+          [
+            1474,
+            491
+          ],
+          [
+            27,
+            172
+          ]
+        ],
+        "threshold": 0.2040816326530612,
+        "fold": 2,
+        "calibrated": false
+      },
+      {
+        "F1": 0.4139590854392298,
+        "AUC": 0.8151124579641208,
+        "MCC": 0.40051193542411684,
+        "TSS": 0.6302249159282417,
+        "HSS": 0.3186556569008009,
+        "TP": 172,
+        "TN": 1505,
+        "FP": 460,
+        "FN": 27,
+        "confusion_matrix": [
+          [
+            1505,
+            460
+          ],
+          [
+            27,
+            172
+          ]
+        ],
+        "threshold": 0.3061224489795918,
+        "fold": 3,
+        "calibrated": false
+      },
+      {
+        "F1": 0.3889502762430939,
+        "AUC": 0.8073510043857967,
+        "MCC": 0.3788709748162626,
+        "TSS": 0.6147020087715933,
+        "HSS": 0.286592839530902,
+        "TP": 176,
+        "TN": 1435,
+        "FP": 530,
+        "FN": 23,
+        "confusion_matrix": [
+          [
+            1435,
+            530
+          ],
+          [
+            23,
+            176
+          ]
+        ],
+        "threshold": 0.4081632653061224,
+        "fold": 4,
+        "calibrated": false
+      }
+    ],
+    "ensemble_strategies": {
+      "majority_vote_calibrated": {
+        "F1": 0.3876651982378855,
+        "AUC": 0.8065876456071708,
+        "MCC": 0.3775181597414982,
+        "TSS": 0.6131752912143416,
+        "HSS": 0.2849809535694972,
+        "TP": 176,
+        "TN": 1432,
+        "FP": 533,
+        "FN": 23,
+        "confusion_matrix": [
+          [
+            1432,
+            533
+          ],
+          [
+            23,
+            176
+          ]
+        ],
+        "strategy": "majority_vote_calibrated",
+        "threshold": 0.5
+      },
+      "average_calibrated_probabilities": {
+        "F1": 0.4418300653594771,
+        "AUC": 0.8236053038730549,
+        "MCC": 0.4255561186655561,
+        "TSS": 0.6472106077461097,
+        "HSS": 0.3539133207289651,
+        "TP": 169,
+        "TN": 1568,
+        "FP": 397,
+        "FN": 30,
+        "confusion_matrix": [
+          [
+            1568,
+            397
+          ],
+          [
+            30,
+            169
+          ]
+        ],
+        "strategy": "average_calibrated_probabilities",
+        "threshold": 0.5
+      },
+      "weighted_calibrated_average": {
+        "F1": 0.4418300653594771,
+        "AUC": 0.8236053038730549,
+        "MCC": 0.4255561186655561,
+        "TSS": 0.6472106077461097,
+        "HSS": 0.3539133207289651,
+        "TP": 169,
+        "TN": 1568,
+        "FP": 397,
+        "FN": 30,
+        "confusion_matrix": [
+          [
+            1568,
+            397
+          ],
+          [
+            30,
+            169
+          ]
+        ],
+        "strategy": "weighted_calibrated_average",
+        "threshold": 0.5,
+        "fold_weights": [
+          0.19894886311858262,
+          0.19870115668136337,
+          0.19905241932143344,
+          0.20416312504452916,
+          0.19913443583409135
+        ]
+      },
+      "weighted_calibrated_probabilities_weighted_thresholds": {
+        "F1": 0.4013761467889908,
+        "AUC": 0.8129809352104032,
+        "MCC": 0.39075931652171614,
+        "TSS": 0.6259618704208063,
+        "HSS": 0.30234678109679497,
+        "TP": 175,
+        "TN": 1467,
+        "FP": 498,
+        "FN": 24,
+        "confusion_matrix": [
+          [
+            1467,
+            498
+          ],
+          [
+            24,
+            175
+          ]
+        ],
+        "strategy": "weighted_calibrated_probabilities_weighted_thresholds",
+        "threshold": 0.261494104498877,
+        "fold_weights": [
+          0.19894886311858262,
+          0.19870115668136337,
+          0.19905241932143344,
+          0.20416312504452916,
+          0.19913443583409135
+        ],
+        "weighted_threshold": 0.261494104498877
+      },
+      "average_raw_probabilities": {
+        "F1": 0.4418300653594771,
+        "AUC": 0.8236053038730549,
+        "MCC": 0.4255561186655561,
+        "TSS": 0.6472106077461097,
+        "HSS": 0.3539133207289651,
+        "TP": 169,
+        "TN": 1568,
+        "FP": 397,
+        "FN": 30,
+        "confusion_matrix": [
+          [
+            1568,
+            397
+          ],
+          [
+            30,
+            169
+          ]
+        ],
+        "strategy": "average_raw_probabilities",
+        "threshold": 0.5
+      }
+    },
+    "best_ensemble": {
+      "F1": 0.4418300653594771,
+      "AUC": 0.8236053038730549,
+      "MCC": 0.4255561186655561,
+      "TSS": 0.6472106077461097,
+      "HSS": 0.3539133207289651,
+      "TP": 169,
+      "TN": 1568,
+      "FP": 397,
+      "FN": 30,
+      "confusion_matrix": [
+        [
+          1568,
+          397
+        ],
+        [
+          30,
+          169
+        ]
+      ],
+      "strategy": "average_calibrated_probabilities",
+      "threshold": 0.5
+    },
+    "performance_analysis": {
+      "individual_mean_tss": 0.6173738923625762,
+      "individual_std_tss": 0.006441225364204972,
+      "individual_max_tss": 0.6302249159282417,
+      "individual_min_tss": 0.6133645325865972,
+      "ensemble_tss": 0.6472106077461097,
+      "tss_improvement_vs_mean": 0.029836715383533496,
+      "tss_improvement_vs_best": 0.01698569181786802,
+      "individual_mean_f1": 0.39286442064246285,
+      "individual_std_f1": 0.012804626469025556,
+      "individual_max_f1": 0.4139590854392298,
+      "ensemble_f1": 0.4418300653594771,
+      "f1_improvement_vs_mean": 0.048965644717014256,
+      "f1_improvement_vs_best": 0.027870979920247285,
+      "individual_mean_mcc": 0.38248373651744555,
+      "individual_std_mcc": 0.010088834132834928,
+      "individual_max_mcc": 0.40051193542411684,
+      "ensemble_mcc": 0.4255561186655561,
+      "mcc_improvement_vs_mean": 0.043072382148110544,
+      "mcc_improvement_vs_best": 0.025044183241439255
+    },
+    "calibration_info": {
+      "n_calibrated_folds": 0,
+      "n_total_folds": 5,
+      "calibration_types": [
+        "None",
+        "None",
+        "None",
+        "None",
+        "None"
+      ],
+      "tau_stars": [
+        0.18367346938775508,
+        0.2040816326530612,
+        0.2040816326530612,
+        0.3061224489795918,
+        0.4081632653061224
+      ],
+      "note": "Ensemble uses calibrated probabilities from per-fold calibration pipeline"
+    },
+    "thresholds": {
+      "fold_thresholds": [
+        0.18367346938775508,
+        0.2040816326530612,
+        0.2040816326530612,
+        0.3061224489795918,
+        0.4081632653061224
+      ],
+      "ensemble_threshold": 0.5,
+      "best_strategy": "average_calibrated_probabilities",
+      "fold_weights": null,
+      "note": "Thresholds from per-fold calibration, no test set optimization"
+    },
+    "metadata": {
+      "n_folds": 5,
+      "n_test_samples": 2164,
+      "model_type": "transformer",
+      "dataset": "sharp_dataset_db_SHARPC_clean_NRT_direct_17features_multiwin_empty_win1-16-31-61-121_no_cmask_M+_chrono_default_20pct",
+      "task": "M+",
+      "calibrated_ensemble": true
+    }
+  }
+}

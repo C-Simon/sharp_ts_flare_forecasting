@@ -1,0 +1,63 @@
+# Ablation Attention Heads Clean Chrono A1: Complete Model Capacity Study with Attention Heads (Clean Dataset with Chronological Split)
+# This file captures the complete study using the clean dataset with chronological split
+# Includes all 384 configurations across 4 dimensions, 4 layers, 4 attention heads, 4 learning rates, 3 seeds
+# Uses clean dataset with 17 features and chronological split
+
+base_command: "python3 main.py --config {conf} && python3 ensemble_evaluation_calibrated.py --config {conf}"
+
+fixed:
+  DATA_CONFIG:
+    base_path: "data/dataset_splits/sharp_dataset_db_SHARPC_clean_NRT_direct_17features_multiwin_empty_win1-16-31-61-121_no_cmask_M+_chrono_default_20pct/splits"
+    window_only: "24h"
+    window_map:
+      "24h": 121
+    window_descriptions:
+      "24h": "24-Hour Window"
+  TASK_CONFIG:
+    data_prefix: "sharp_dataset_db_SHARPC_clean_NRT_direct_17features_multiwin_empty_win1-16-31-61-121_no_cmask_M+_chrono_default_20pct"
+  CURRENT_MODEL: "TRANSFORMER_ATTENTION"
+  CURRENT_DATASET:
+    name: "M+"
+    description: "M-class flares and above (chronological split)"
+    data_prefix: "sharp_dataset_db_SHARPC_clean_NRT_direct_17features_multiwin_empty_win1-16-31-61-121_no_cmask_M+_chrono_default_20pct"
+    input_dim: 17
+    base_path: "./data/dataset_splits/sharp_dataset_db_SHARPC_clean_NRT_direct_17features_multiwin_empty_win1-16-31-61-121_no_cmask_M+_chrono_default_20pct/splits"
+  OUTPUT_CONFIG:
+    results_dir: "results/ablation_clean/ablation_clean_heads"
+  # Baseline settings - no additional features
+  MODEL_CONFIG:
+    input_dim: 17
+    temporal_encoding: "none"  # No temporal encoding
+    use_mask_concatenation: true  # Keep mask concatenation (standard)
+  TRAINING_CONFIG:
+    batch_size: 64
+    weight_decay: 1e-4
+    num_epochs: 100
+    patience: 20
+    n_folds: 5
+    lr_scheduler:
+      type: "CosineAnnealingLR"
+      T_max: 100
+    calibration:
+      enabled: false  # No calibration
+    threshold_optimization:
+      enabled: false  # No threshold optimization
+
+sweep:
+  # Model capacity parameters
+  MODEL_CONFIG.model_dim: [64, 128, 256]
+  MODEL_CONFIG.num_layers: [2, 4, 6]
+  MODEL_CONFIG.num_heads: [1, 2, 4, 8]  # Attention heads ablation
+  # Learning rates (decimal notation to match actual results)
+  TRAINING_CONFIG.learning_rate: [0.00005, 0.0001, 0.0005, 0.001]
+  # Seeds for statistical significance
+  seed: [0, 1, 2]
+
+name_template: "{CURRENT_MODEL}_baseline_dim{MODEL_CONFIG_model_dim}_layers{MODEL_CONFIG_num_layers}_heads{MODEL_CONFIG_num_heads}_lr{TRAINING_CONFIG_learning_rate}_s{seed}"
+conf_template: "configs/ablation/runs/ablation_clean_heads/{name}.py"
+logdir_template: "results/ablation_clean/ablation_clean_heads/{name}/logs"
+done_file_template: "results/ablation_clean/ablation_clean_heads/{name}/DONE"
+skip_if_done: true
+
+# Total configurations: 3 dimensions × 3 layers × 4 attention heads × 4 learning rates × 3 seeds = 432
+# This extends the baseline study to include attention heads ablation with clean dataset and chronological split
