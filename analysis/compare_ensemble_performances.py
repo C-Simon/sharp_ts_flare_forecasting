@@ -375,7 +375,7 @@ def main():
         return
     
     # Output directory: same folder as this script (project root)
-    output_dir = Path(__file__).resolve().parent / "analysis"
+    output_dir = Path(__file__).resolve().parent
     output_dir.mkdir(parents=True, exist_ok=True)
     output_dir = str(output_dir)
 

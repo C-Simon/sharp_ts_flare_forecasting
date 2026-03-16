@@ -46,16 +46,12 @@ Specialized script for generating attention visualizations. Features:
 ## Models
 
 ### src/models/transformer_with_attention.py
-Implementation of the base transformer model. Features:
+Transformer model with attention visualization capabilities. Features:
 - Mask-aware transformer architecture
 - Positional encoding
 - Multi-head attention
 - Feed-forward networks
 - Binary classification head
-
-### src/models/transformer_with_attention.py (extended)
-Extended transformer model with attention visualization capabilities. Features:
-- All features from base transformer
 - Attention weight extraction
 - Custom attention mechanisms
 - Enhanced visualization support
@@ -198,6 +194,9 @@ python analysis/visualize_attention.py --model_path path/to/model --data_path pa
 - Matplotlib
 - tqdm
 - h5py
+- pandas
+- scipy
+- seaborn
 
 ## File Structure
 ```
@@ -205,11 +204,16 @@ project/
 ├── train.py
 ├── evaluate.py
 ├── config.py
+├── configs/
+│   ├── base/
+│   └── ablation/
 ├── analysis/
 │   ├── main_plot_only.py
 │   ├── attention_explorer.py
 │   ├── visualize_attention.py
 │   └── ...
+├── ablation/
+├── scripts/
 ├── src/
 │   ├── models/
 │   │   └── transformer_with_attention.py
@@ -222,8 +226,6 @@ project/
 │       ├── metrics.py
 │       ├── path_manager.py
 │       └── model_manager.py
-└── data/
-    └── ...
 ```
 
 ## Best Practices
@@ -238,7 +240,6 @@ project/
 ## Planned Features
 
 ### Model Architecture
-- LSTM model support for comparison with transformer
 - Additional attention mechanisms
 - More sophisticated ensemble methods
 
